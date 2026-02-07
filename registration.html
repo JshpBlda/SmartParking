@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: linear-gradient(135deg, #1d2b64, #f8cdda);
+        }
+        .container {
+            width: 350px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+            overflow: hidden;
+            position: relative;
+        }
+        .form {
+            width: 100%;
+            padding: 40px;
+            text-align: center;
+        }
+        h2 {
+            margin-bottom: 20px;
+            font-weight: bold;
+            color: #333;
+        }
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 5px;
+            background: #f4f4f4;
+            transition: all 0.3s ease;
+            outline: none;
+        }
+        input:focus {
+            background: #e0e0e0;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            background: #1d2b64;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+        button:hover {
+            background: #14204e;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <form class="form" action="php/registration.php" method="POST" enctype="multipart/form-data">
+            <h2>Register</h2>
+            <div id="pwdError" style="display:none; color:#b71c1c; background:#ffe0e0; border-radius:6px; padding:8px 0; margin-bottom:10px; font-weight:bold;">PWD proof is required.</div>
+            <div id="regError" style="display:none; color:#b71c1c; background:#ffe0e0; border-radius:6px; padding:8px 0; margin-bottom:10px; font-weight:bold;">This account already existed.</div>
+            <label for="fname">First Name:</label>
+            <input type="text" id="fname" name="fname" required>
+
+            <label for="lname">LastName:</label>
+            <input type="text" id="lname" name="lname" required>
+
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="user_id">Make User ID:</label>
+            <input type="text" id="user_id" name="user_id" required placeholder="Enter your unique User ID">
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+                <label for="plate_number">Plate Number:</label>
+                <input type="text" id="plate_number" name="plate_number" required placeholder="Enter your vehicle plate number">
+            <div style="text-align:left; margin:10px 0 5px 0;">
+                <input type="checkbox" id="is_pwd" name="is_pwd" value="1" style="width:auto;">
+                <label for="is_pwd" style="display:inline;">I am a Person with Disability (PWD)</label>
+            </div>
+            <div id="pwdProofDiv" style="display:none; text-align:left; margin-bottom:10px;">
+                <label for="pwd_proof">Upload PWD ID/Certificate (image/pdf):</label>
+                <input type="file" id="pwd_proof" name="pwd_proof" accept="image/*,application/pdf">
+            </div>
+            <button type="submit" name="register">Register</button>
+
+            <div style="margin-top: 15px; color: #333; font-size: 15px;">Already have an account?
+                <br>
+                <a href="index.html" style="display: inline-block; background: #1d2b64; color: white; border-radius: 5px; padding: 6px 18px; font-size: 15px; font-weight: bold; text-decoration: none; margin-top: 10px; transition: background 0.3s ease;">Log in</a>
+            </div>
+        </form>
+        <script>
+        // Show error if ?error=exists in URL
+        if (window.location.search.includes('error=exists')) {
+            document.getElementById('regError').style.display = 'block';
+        }
+        // Show/hide PWD proof upload if PWD is checked
+        document.getElementById('is_pwd').addEventListener('change', function() {
+            document.getElementById('pwdProofDiv').style.display = this.checked ? 'block' : 'none';
+        });
+
+        // Require file upload if PWD is checked
+        document.querySelector('form').addEventListener('submit', function(e) {
+            var isPWD = document.getElementById('is_pwd').checked;
+            var pwdProof = document.getElementById('pwd_proof').files.length;
+            if (isPWD && pwdProof === 0) {
+                document.getElementById('pwdError').style.display = 'block';
+                e.preventDefault();
+            } else {
+                document.getElementById('pwdError').style.display = 'none';
+            }
+        });
+        </script>
+    </div>
+</body>
+</html>

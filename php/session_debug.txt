@@ -1,0 +1,11 @@
+Array
+(
+    [user_id] => 0329
+    [admin_logged_in] => 1
+    [admin_username] => miyuki
+    [admin_user_id] => 456
+    [admin_full_name] => josehp
+    [role] => admin
+    [is_admin] => 1
+    [admin_id] => 6
+)

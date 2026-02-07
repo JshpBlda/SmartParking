@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS system_settings (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    parking_rate DECIMAL(10,2) DEFAULT 0.00,
+    operating_start TIME NOT NULL,
+    operating_end TIME NOT NULL,
+    updated_at DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+);

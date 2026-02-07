@@ -1,0 +1,3384 @@
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-14","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-14","start_time":"08:01","end_time":"10:01"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-14","start_time":"08:01","end_time":"10:01"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-14","start_time":"08:01","end_time":"10:01"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-14","start_time":"08:01","end_time":"10:01"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-14","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-14","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-14","start_time":"08:01","end_time":"10:01"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-14","start_time":"08:00","end_time":"00:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-14","start_time":"08:00","end_time":"12:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-14","start_time":"08:00","end_time":"11:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-14","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"Slot A1","reservation_date":"2026-01-14","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-14","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-14","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-14","start_time":"11:00","end_time":"12:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-14","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-15","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A2","reservation_date":"2026-01-15","start_time":"10:00","end_time":"12:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"B1","reservation_date":"2026-01-15","start_time":"10:00","end_time":"12:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-15","start_time":"10:00","end_time":"14:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0929","slot_id":"A1","reservation_date":"2026-01-15","start_time":"10:00","end_time":"14:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0929","slot_id":"A1","reservation_date":"2026-01-16","start_time":"10:00","end_time":"14:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-15","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-15","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-15","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"PWD1","slot_id":"852","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"A1","slot_id":"852","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"PWS","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"PWD1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"PWD1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"PWD2","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"PWD2","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:22","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"A2","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"A2","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"A2","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"PWD1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"PWD2","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"PWD1","reservation_date":"2026-01-17","start_time":"11:00","end_time":"13:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A2","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"A2","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"A2","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"A1","reservation_date":"2026-01-17","start_time":"12:00","end_time":"15:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A2","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"PWD1","reservation_date":"2026-01-31","start_time":"10:00","end_time":"12:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"PWD1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"PWD1","reservation_date":"2026-01-17","start_time":"08:00","end_time":"22:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"PWD2","reservation_date":"2026-01-17","start_time":"17:00","end_time":"18:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-18","start_time":"08:00","end_time":"23:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-18","start_time":"08:00","end_time":"17:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-18","start_time":"08:00","end_time":"17:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-18","start_time":"08:00","end_time":"17:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-18","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-18","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-18","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-18","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-18","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"A1","reservation_date":"2026-01-18","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"A1","reservation_date":"2026-01-18","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"A1","reservation_date":"2026-01-18","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"A1","reservation_date":"2026-01-18","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"A1","reservation_date":"2026-01-18","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"PWD1","reservation_date":"2026-01-18","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-19","start_time":"18:00","end_time":"19:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-19","start_time":"18:00","end_time":"19:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-18","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-19","start_time":"18:00","end_time":"19:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-18","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-19","start_time":"12:00","end_time":"15:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"A1","reservation_date":"2026-01-18","start_time":"08:00","end_time":"11:10"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"A1","reservation_date":"2026-01-18","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"PWD1","reservation_date":"2026-01-19","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-19","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"PWD1","reservation_date":"2026-01-18","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"PWD1","reservation_date":"2026-01-19","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"PWD1","reservation_date":"2026-01-18","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"PWD1","reservation_date":"2026-01-19","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"PWD1","reservation_date":"2026-01-18","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"PWD1","reservation_date":"2026-01-18","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"PWD1","reservation_date":"2026-01-18","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"PWD2","reservation_date":"2026-01-18","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"B!","reservation_date":"2026-01-18","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"B1","reservation_date":"2026-01-18","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"VIP1","reservation_date":"2026-01-18","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"VIP2","reservation_date":"2026-01-18","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-18","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"A1","reservation_date":"2026-01-18","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"PWD1","reservation_date":"2026-01-18","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"PWD1","reservation_date":"2026-01-18","start_time":"08:00","end_time":"11:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"PWD1","reservation_date":"2026-01-18","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-18","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-19","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-20","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"852","slot_id":"PWD1","reservation_date":"2026-01-19","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-19","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-19","start_time":"08:00","end_time":"23:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"a1","reservation_date":"2026-01-20","start_time":"10:00","end_time":"12:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-20","start_time":"10:00","end_time":"12:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-20","start_time":"10:00","end_time":"12:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-21","start_time":"10:00","end_time":"12:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-20","start_time":"10:00","end_time":"12:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"VIP1","reservation_date":"2026-01-19","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"VIP2","reservation_date":"2026-01-19","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-20","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A2","reservation_date":"2026-01-19","start_time":"08:00","end_time":"12:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-20","start_time":"08:00","end_time":"12:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"TO10","reservation_date":"2026-01-20","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"OUTSIDE1","reservation_date":"2026-01-20","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"OUTSIDE1","reservation_date":"2026-01-20","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"OUTSIDE1","reservation_date":"2026-01-20","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-20","start_time":"10:00","end_time":"12:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"0329","slot_id":"A1","reservation_date":"2026-01-20","start_time":"10:00","end_time":"12:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-20","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-20","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-20","start_time":"12:00","end_time":"15:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"PWD1","reservation_date":"2026-01-20","start_time":"17:20","end_time":"18:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"PWD1","reservation_date":"2026-01-20","start_time":"17:30","end_time":"18:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-20","start_time":"17:30","end_time":"18:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"PWD1","reservation_date":"2026-01-20","start_time":"21:00","end_time":"22:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"90","slot_id":"A1","reservation_date":"2026-01-21","start_time":"10:00","end_time":"12:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"90","slot_id":"A1","reservation_date":"2026-01-21","start_time":"10:00","end_time":"12:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"90","slot_id":"A1","reservation_date":"2026-01-20","start_time":"22:00","end_time":"23:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"90","slot_id":"A1","reservation_date":"2026-01-20","start_time":"22:00","end_time":"23:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"90","slot_id":"A1","reservation_date":"2026-01-21","start_time":"22:00","end_time":"23:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"90","slot_id":"A1","reservation_date":"2026-01-21","start_time":"22:00","end_time":"23:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"90","slot_id":"A1","reservation_date":"2026-01-21","start_time":"22:00","end_time":"12:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"90","slot_id":"A1","reservation_date":"2026-01-21","start_time":"10:00","end_time":"12:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"90","slot_id":"A1","reservation_date":"2026-01-21","start_time":"12:00","end_time":"13:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"90","slot_id":"A1","reservation_date":"2026-01-21","start_time":"12:00","end_time":"13:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-22","start_time":"15:00","end_time":"17:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A2","reservation_date":"2026-01-22","start_time":"15:00","end_time":"17:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-22","start_time":"15:00","end_time":"17:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A2","reservation_date":"2026-01-23","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A2","reservation_date":"2026-01-23","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-23","start_time":"08:10","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A2","reservation_date":"2026-01-23","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"90","slot_id":"A2","reservation_date":"2026-01-23","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"90","slot_id":"A1","reservation_date":"2026-01-23","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-23","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"90","slot_id":"A2","reservation_date":"2026-01-23","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"456","slot_id":"A1","reservation_date":"2026-01-23","start_time":"18:00","end_time":"20:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"456","slot_id":"A1","reservation_date":"2026-01-23","start_time":"18:00","end_time":"20:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"456","slot_id":"A1","reservation_date":"2026-01-23","start_time":"18:00","end_time":"20:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-23","start_time":"18:00","end_time":"20:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A2","reservation_date":"2026-01-23","start_time":"18:00","end_time":"20:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A2","reservation_date":"2026-01-24","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-24","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A2","reservation_date":"2026-01-24","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-25","start_time":"01:03","end_time":"01:04"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-25","start_time":"01:04","end_time":"01:05"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-25","start_time":"01:05","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-25","start_time":"08:00","end_time":"00:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-25","start_time":"08:00","end_time":"11:05"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-25","start_time":"08:00","end_time":"23:05"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-25","start_time":"01:00","end_time":"01:07"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-25","start_time":"00:00","end_time":"01:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-25","start_time":"00:00","end_time":"01:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-25","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-25","start_time":"00:00","end_time":"02:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-26","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"90","slot_id":"A1","reservation_date":"2026-01-26","start_time":"14:00","end_time":"15:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"90","slot_id":"A1","reservation_date":"2026-01-26","start_time":"15:00","end_time":"17:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-27","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-27","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-02-03","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-27","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"90","slot_id":"A1","reservation_date":"2026-01-27","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"90","slot_id":"A2","reservation_date":"2026-01-27","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"90","slot_id":"A1","reservation_date":"2026-01-20","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"90","slot_id":"A1","reservation_date":"2026-01-20","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-27","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-27","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-28","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-27","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-28","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"456","slot_id":"A1","reservation_date":"2026-01-28","start_time":"00:00","end_time":"02:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-28","start_time":"00:00","end_time":"02:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-28","start_time":"00:00","end_time":"02:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-28","start_time":"00:00","end_time":"02:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-28","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-28","start_time":"06:20","end_time":"08:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-28","start_time":"06:30","end_time":"08:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-28","start_time":"06:40","end_time":"08:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-29","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-29","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-29","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-29","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-29","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-29","start_time":"10:00","end_time":"17:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-29","start_time":"18:00","end_time":"22:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-30","start_time":"11:00","end_time":"00:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-30","start_time":"11:00","end_time":"12:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-30","start_time":"11:00","end_time":"12:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"456","slot_id":"A1","reservation_date":"2026-01-30","start_time":"11:00","end_time":"12:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-30","start_time":"11:00","end_time":"12:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-30","start_time":"11:00","end_time":"12:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-30","start_time":"08:00","end_time":"09:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-30","start_time":"17:00","end_time":"18:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-30","start_time":"17:00","end_time":"18:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-31","start_time":"16:00","end_time":"17:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-31","start_time":"16:50","end_time":"18:30"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-31","start_time":"17:30","end_time":"19:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-31","start_time":"17:50","end_time":"18:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-01-31","start_time":"18:00","end_time":"18:30"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"Motorcycle 1","reservation_date":"2026-02-01","start_time":"16:30","end_time":"17:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"Motorc","reservation_date":"2026-02-01","start_time":"16:30","end_time":"17:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"90","slot_id":"Motorcycle 1","reservation_date":"2026-02-01","start_time":"16:30","end_time":"17:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"90","slot_id":"","reservation_date":"2026-02-01","start_time":"16:30","end_time":"17:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"90","slot_id":"","reservation_date":"2026-02-01","start_time":"16:30","end_time":"17:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"90","slot_id":"","reservation_date":"2026-02-01","start_time":"16:30","end_time":"17:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"90","slot_id":"","reservation_date":"2026-02-01","start_time":"16:30","end_time":"17:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"90","slot_id":"2","reservation_date":"2026-02-01","start_time":"16:30","end_time":"17:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"90","slot_id":"","reservation_date":"2026-02-01","start_time":"16:30","end_time":"17:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"90","slot_id":"53","reservation_date":"2026-02-01","start_time":"16:30","end_time":"17:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"90","slot_id":"39","reservation_date":"2026-02-01","start_time":"17:10","end_time":"18:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"90","slot_id":"39","reservation_date":"2026-02-01","start_time":"17:25","end_time":"18:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"90","slot_id":"39","reservation_date":"2026-02-01","start_time":"16:00","end_time":"17:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"90","slot_id":"A1","reservation_date":"2026-02-01","start_time":"18:00","end_time":"19:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"","reservation_date":"2026-02-01","start_time":"22:00","end_time":"23:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"","reservation_date":"2026-02-01","start_time":"22:00","end_time":"23:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"","reservation_date":"2026-02-01","start_time":"22:00","end_time":"23:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"39","reservation_date":"2026-02-01","start_time":"22:00","end_time":"23:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"53","reservation_date":"2026-02-02","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"39","reservation_date":"2026-02-02","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"2","reservation_date":"2026-02-02","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"","reservation_date":"2026-02-02","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"39","reservation_date":"2026-02-02","start_time":"03:00","end_time":"04:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"39","reservation_date":"2026-02-02","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"39","reservation_date":"2026-02-02","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"39","reservation_date":"2026-02-02","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"39","reservation_date":"2026-02-02","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-02-03","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"456","slot_id":"39","reservation_date":"2026-02-03","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"456","slot_id":"39","reservation_date":"2026-02-03","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"456","slot_id":"39","reservation_date":"2026-02-03","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"456","slot_id":"39","reservation_date":"2026-02-03","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"39","reservation_date":"2026-02-03","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"53","reservation_date":"2026-02-03","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"54","reservation_date":"2026-02-03","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"54","reservation_date":"2026-02-03","start_time":"11:00","end_time":"12:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"55","reservation_date":"2026-02-03","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"55","reservation_date":"2026-02-03","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"53","reservation_date":"2026-02-03","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"A1","reservation_date":"2026-02-03","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"Motorcycle 1","reservation_date":"2026-02-03","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"Motorcycle 2","reservation_date":"2026-02-03","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"39","reservation_date":"2026-02-03","start_time":"08:00","end_time":"10:00"}
+)
+Array
+(
+    [POST] => Array
+        (
+        )
+
+    [GET] => Array
+        (
+        )
+
+    [INPUT] => {"user_id":"369","slot_id":"39","reservation_date":"2026-02-04","start_time":"08:00","end_time":"10:00"}
+)
